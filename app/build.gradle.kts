@@ -15,8 +15,8 @@ android {
         applicationId = "de.minipc.appdialer.nxt"
         minSdk = 26
         targetSdk = 35
-        versionCode = 35
-        versionName = "0.15.1"
+        versionCode = 36
+        versionName = "0.15.2"
     }
 
     // F-Droid: kein von Google verschluesselter Abhaengigkeits-Block im APK
@@ -61,6 +61,8 @@ android {
         buildConfig = true
     }
     packaging {
+        // Nicht strippen: sonst haengt das APK davon ab, ob ein NDK installiert ist (F-Droid hat keins)
+        jniLibs.keepDebugSymbols += "**/*.so"
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
         }
