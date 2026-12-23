@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Statische Verknuepfungen (STATIC_SHORTCUTS = 2 in Shortcuts.kt) + App Action fuer den System-Assistenten.
+     Ausgewertet in MainActivity.handle() ueber launchRequest(). -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <!-- "Suche X in AppDialer": X kommt als Extra "feature" und fuellt die Suche vor -->
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="de.minipc.appdialer.nxt"
+            android:targetClass="de.minipc.appdialer.nxt.MainActivity">
+            <parameter android:name="feature" android:key="feature" />
+        </intent>
+    </capability>
+
+    <shortcut
+        android:shortcutId="search"
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_search"
+        android:shortcutShortLabel="@string/shortcut_search_short"
+        android:shortcutLongLabel="@string/shortcut_search_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="de.minipc.appdialer.nxt"
+            android:targetClass="de.minipc.appdialer.nxt.MainActivity">
+            <extra android:name="mode" android:value="search" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="contacts"
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_person"
+        android:shortcutShortLabel="@string/shortcut_contacts_short"
+        android:shortcutLongLabel="@string/shortcut_contacts_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="de.minipc.appdialer.nxt"
+            android:targetClass="de.minipc.appdialer.nxt.MainActivity">
+            <extra android:name="mode" android:value="contacts" />
+        </intent>
+    </shortcut>
+</shortcuts>

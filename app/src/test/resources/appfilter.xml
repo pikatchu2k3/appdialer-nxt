@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auszug im ueblichen ADW/Nova-Format, wie es Icon-Packs mitliefern -->
+<resources>
+    <iconback img1="iconback" />
+    <iconmask img1="iconmask" />
+    <scale factor="0.85" />
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="chrome" />
+    <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="calculator" />
+    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar" />
+    <item component="ComponentInfo{org.telegram.messenger/.DefaultIcon}" drawable="telegram" />
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="chrome_alt" />
+    <item component=":LAUNCHER_ACTION_APP_DRAWER" drawable="drawer" />
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="" />
+    <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_" />
+</resources>

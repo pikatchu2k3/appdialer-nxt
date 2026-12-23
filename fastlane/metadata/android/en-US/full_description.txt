@@ -1,0 +1,13 @@
+AppDialer NXT is a T9 search for your apps and contacts. It opens as a small overlay: start typing on the keypad and tap a result to open the app or dial the contact.
+
+<b>Features</b>
+* Live search by name, package name or phone number, forgives one typo
+* T9 keypad or QWERTZ/QWERTY
+* Favorites, hidden entries, ranking by your own usage
+* Keyboard themes with preview, custom accent color
+* Swipe gestures and long-press quick access
+* Icon packs, two widgets, settings backup
+* Optional: default assistant, disabled apps via App Ops Shizuku
+
+<b>Privacy</b>
+No trackers, no ads, no account and no Internet permission. Contacts access is optional and only used for searching on your device.

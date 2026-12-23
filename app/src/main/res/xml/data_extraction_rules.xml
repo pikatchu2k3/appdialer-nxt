@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keine Cloud-Sicherung und keine Geraeteuebertragung der DataStore-Dateien (Nutzungsverlauf, Favoriten);
+     die App hat eigenen Export/Import. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="datastore/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="datastore/" />
+    </device-transfer>
+</data-extraction-rules>
