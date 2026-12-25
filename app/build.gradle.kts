@@ -15,8 +15,8 @@ android {
         applicationId = "de.minipc.appdialer.nxt"
         minSdk = 26
         targetSdk = 35
-        versionCode = 36
-        versionName = "0.15.2"
+        versionCode = 37
+        versionName = "0.15.3"
     }
 
     // F-Droid: kein von Google verschluesselter Abhaengigkeits-Block im APK
